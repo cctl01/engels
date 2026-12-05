@@ -1,0 +1,26 @@
+{
+  "topic": "Song3",
+  "words": [
+    {"english":"push yourself","dutch":"jezelf uitdagen","image":"assets/images/push_yourself.png"},
+    {"english":"outdoors","dutch":"buiten","image":"assets/images/outdoors.png"},
+    {"english":"running","dutch":"rennen","image":"assets/images/running.png"},
+    {"english":"challenge","dutch":"uitdaging","image":"assets/images/challenge.png"},
+    {"english":"technique","dutch":"techniek","image":"assets/images/technique.png"},
+    {"english":"balance","dutch":"evenwicht","image":"assets/images/balance.png"},
+    {"english":"energy","dutch":"energie","image":"assets/images/energy.png"},
+    {"english":"power","dutch":"kracht","image":"assets/images/power.png"},
+    {"english":"courage","dutch":"moed","image":"assets/images/courage.png"},
+    {"english":"Keep going!","dutch":"Ga door!","image":"assets/images/keep_going.png"},
+    {"english":"You can do it!","dutch":"Je kunt het!","image":"assets/images/you_can_do_it.png"},
+    {"english":"Don't stress.","dutch":"Maak je niet druk.","image":"assets/images/dont_stress.png"},
+    {"english":"Let's push on.","dutch":"Laten we doorgaan.","image":"assets/images/lets_push_on.png"},
+    {"english":"Go for it!","dutch":"Ga ervoor!","image":"assets/images/go_for_it.png"}
+  ],
+  "sentences": [
+    { "dutch": "Ik wil raften proberen.", "english": "I want to try rafting." },
+    { "dutch": "Ik weet niet zeker of ik het kan.", "english": "I'm not sure I can do it" },
+    { "dutch": "Je bent in goede conditie.", "english": "You are in good shape." },
+    { "dutch": "Je moet alleen de moed hebben.", "english": "You just need the courage." }
+
+  ]
+}
